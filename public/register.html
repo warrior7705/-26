@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Register — शिल्प'26</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Yatra+One&family=Cinzel:wght@500;600;700;900&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <div class="nav-brand"><span class="hi js-brand-hindi">शिल्प</span></div>
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="timeline.html">Timeline</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="register.html" class="nav-cta">Register</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="eyebrow">Reserve your spot</div>
+  <h1>Registration</h1>
+</section>
+
+<section class="section alt">
+  <div class="wrap">
+    <div class="reg-wrap">
+      <div class="reg-info reveal">
+        <h3>How to register</h3>
+        <p>Fill in the form and submit — it's sent to the registration database (see <code>/server</code>). If the backend isn't running, it will fall back to opening a pre-filled email instead.</p>
+        <ul class="reg-facts">
+          <li><span>Registration fee</span><span class="editable" id="regFee"></span></li>
+          <li><span>Deadline</span><span class="editable" id="regDeadline"></span></li>
+          <li><span>Payment mode</span><span class="editable" id="regPayment"></span></li>
+          <li><span>Team size</span><span id="regTeamSize"></span></li>
+          <li><span>Contact email</span><span class="editable" id="regEmail"></span></li>
+        </ul>
+      </div>
+      <form class="reg-form reveal" id="regForm">
+        <div class="f-row">
+          <div class="f-group">
+            <label for="rName">Full name</label>
+            <input type="text" id="rName" required>
+          </div>
+          <div class="f-group">
+            <label for="rPhone">Phone number</label>
+            <input type="tel" id="rPhone" required>
+          </div>
+        </div>
+        <div class="f-row">
+          <div class="f-group">
+            <label for="rEmail">Email</label>
+            <input type="email" id="rEmail" required>
+          </div>
+          <div class="f-group">
+            <label for="rYear">Branch / Year</label>
+            <input type="text" id="rYear" placeholder="e.g. Civil, TE" required>
+          </div>
+        </div>
+        <div class="f-group">
+          <label for="rTeam">Team member names (if any)</label>
+          <input type="text" id="rTeam" placeholder="Comma-separated, max 3 incl. you">
+        </div>
+        <div class="f-group">
+          <label>Events you're registering for</label>
+          <div class="checks" id="eventChecks"></div>
+        </div>
+        <button type="submit" class="btn btn-primary submit-btn">Submit Registration</button>
+        <div class="form-msg" id="formMsg"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="f-title js-foot-title">शिल्प'26</div>
+  <div class="f-sub js-foot-sub"></div>
+  <div class="f-rule"></div>
+  <div class="f-social">
+    <a href="#" id="socialInsta" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="#F3E9D2"/></svg></a>
+    <a href="#" id="socialLinkedin" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="3"/><line x1="7" y1="10" x2="7" y2="17"/><circle cx="7" cy="6.5" r="0.6" fill="#F3E9D2"/><line x1="12" y1="17" x2="12" y2="10"/><path d="M12 13c0-2 2-3 4-1.5 v5.5"/></svg></a>
+  </div>
+  <div class="f-copy">&copy; 2026 शिल्प'26 &middot; Department of Civil Engineering, VGEC &middot; Edit content in js/config.js</div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

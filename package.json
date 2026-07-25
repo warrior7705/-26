@@ -1,0 +1,16 @@
+{
+  "name": "shilp26-website",
+  "version": "1.0.0",
+  "description": "Shilp'26 — Department of Civil Engineering, VGEC fest website with registration backend",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node --watch server/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mysql2": "^3.9.7"
+  }
+}
